@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Builder",
+  "description": "An intelligent resume builder that leverages AI to help users craft professional, ATS-friendly resumes. It features section-by-section generation, job description matching, multiple export formats, and customizable templates, all while ensuring user privacy by storing data locally.",
+  "requestFramePermissions": []
+}
